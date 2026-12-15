@@ -6,6 +6,10 @@
 
 - 修复 8 个人物 `FIDELITY.md` 指向不存在的 `references/fidelity-scorecard.md` 的遗留断链：从女娲官方参考文件补回 `references/fidelity-scorecard.md`，并在 THIRD_PARTY_NOTICES 里说明来源。包 files 列表加入 `references`。
 
+## 0.2.11 — 2026-12-15
+
+- 补回 `fidelity-scorecard.md` 后，把文件内指向女娲仓库的 `../COMMUNITY.md`、`../CONTRIBUTING.md` 两个外部相对链接改成纯文本，避免在本仓库内再产生断链。
+
 ## 0.2.9 — 2026-12-15
 
 - 演示视频与封面已从仓库当前文件和整段历史中移除，README 与包内容说明同步删除视频链接；降低仓库体积和克隆成本。
