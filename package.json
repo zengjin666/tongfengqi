@@ -1,0 +1,34 @@
+{
+  "name": "tongfengqi",
+  "version": "0.1.0",
+  "description": "同风起 · 青年圆桌：给年轻人的多视角思维圆桌（11 位人物视角 + 主持规则）。",
+  "icon": "./assets/icon.png",
+  "license": "MIT",
+  "author": "Tongfengqi contributors",
+  "homepage": "https://github.com/zengjin666/tongfengqi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zengjin666/tongfengqi.git"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "agent-skill",
+    "roundtable",
+    "perspectives",
+    "youth"
+  ],
+  "files": [
+    "skills",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

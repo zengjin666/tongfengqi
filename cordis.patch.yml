@@ -1,0 +1,7 @@
+# DSH 插件入口：复用 DSH 自带的文件系统 skill 提供方，把本包 skills/ 目录注册为技能根目录。
+- insert:
+    - id: tongfengqi-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: tongfengqi
+        bundledSkillDir: !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('tongfengqi/package.json')), 'skills')
