@@ -8,11 +8,9 @@
 
 这是一个基于 [Agent Skills](https://agentskills.io) 的免费开源技能包，内置「圆桌主持 + **11 位人物思维视角**」。人物视角是按公开著作、访谈、历史记录提炼的思维框架（其中毛主席视角附完整调研底稿、案例库、原话库与盲测记录），**不是本人，也不代表本人**。
 
-**先看 v3 概念片（约 71 秒，1080×1920，无声字幕版）：** [demo/tongfengqi-demo-03.mp4](demo/tongfengqi-demo-03.mp4) · 封面：[demo/cover.png](demo/cover.png)
+**先看 v4 概念片（48.7 秒，1080×1920，含轻环境配乐）：** [demo/tongfengqi-demo-04.mp4](demo/tongfengqi-demo-04.mp4) · 封面：[demo/cover.png](demo/cover.png) · [分镜与美术说明](docs/douyin-script-v4.md)
 
-> v3 更新：暖纸墨色的人文视觉（不再整片暗色科技风）；11 位不同领域人物；文科/设计内容/软件三个样本；每位上桌人物有简略身份与自己的纸色/墨色；动态纸纹与微尘；去掉了“接住/倒出来”这类 AI 腔。代码感只保留在卡帕西那一屏。
-
-> v3.1 动效版（2026-12-15）：上一版动效太轻、手机上看像静态。已加上看得见的整页滑入转场、缓慢推镜（Ken Burns）、墨色风线、流动纸尘、进度条光点；人物和文案不变。
+> v4 重制（2026-12-15，美术与节奏大改）：不再用字卡拼视频。主体视觉换成五幅公版古画（《溪山行旅图》《清明上河图》《千里江山图》《富春山居图》和《山中冬夜》），配合暖纸书页、橙黄大字海报、纯黑舞台、墨绿黑板、亮蓝强对比等五种完全不同的画面世界；文字量大幅减少，只保留一句问题、一句回答；用缓慢拉镜、手卷平移、字逐行显现、粉笔图渐画、黑场聚光、播放曲线生长等动效；并加入一段自己合成的轻环境配乐（已不再无声）。画作来源与许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md#视频同风起-v4-使用的公版画作)。
 
 ---
 
@@ -57,11 +55,13 @@ tongfengqi/
 │   ├── taleb-perspective/             # 塔勒布：风险、不确定性、反脆弱
 │   └── mrbeast-perspective/           # MrBeast：内容创作、短视频、执行
 ├── docs/
+│   ├── douyin-script-v4.md            # v4 演示片分镜、美术与文案
+│   ├── QA.md                          # 每次改版后的自查清单与记录
 │   ├── douyin-script-v3.md            # v3 演示视频分镜与文案
 │   └── douyin-ep01.md                 # 第一版脚本（存档）
 ├── demo/
-│   ├── tongfengqi-demo-03.mp4         # v3 概念片（约 71 秒，1080×1920，无声）
-│   └── cover.png                      # v3 封面图
+│   ├── tongfengqi-demo-04.mp4         # v4 概念片（48.7 秒，1080×1920，含环境配乐）
+│   └── cover.png                      # v4 封面图
 ├── install.ps1                        # Windows：复制技能到 ~/.dsh/skills
 ├── install.sh                         # macOS/Linux：复制技能到 ~/.dsh/skills
 ├── LICENSE                            # MIT（本包原创部分）
