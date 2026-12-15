@@ -14,6 +14,8 @@ dsh plugin --profile desktop add github:zengjin666/tongfengqi
 
 或者在 DSH 里对助手说「把 github:zengjin666/tongfengqi 装成插件」。装完**新开一个会话**。插件页的「已安装插件」里能看到 `tongfengqi`。
 
+**要给朋友的一句话安装指令、以及让智能体自己装的完整话术：[docs/INSTALL-CARD.md](docs/INSTALL-CARD.md)。**
+
 > 已经装了插件，就不要再运行下面的手动复制脚本或往 `.dsh/skills` 再复制一份——两种方式**二选一**，同时装会出现同名技能两份。
 
 ## 刚装完：30 秒上手（复制就能用）
