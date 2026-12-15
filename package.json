@@ -1,7 +1,7 @@
 {
   "name": "tongfengqi",
-  "version": "0.2.5",
-  "description": "同风起 · 青年规划圆桌：给还在读书、刚毕业或刚起步的年轻人做多视角规划（11 位人物视角 + 主持规则）。",
+  "version": "0.2.6",
+  "description": "同风起 · 青年规划圆桌：给还在读书、刚毕业或刚起步的年轻人做多视角规划（11 位人物视角 + 主持规则）。在对话里说「开个圆桌：……」即可开始。",
   "icon": "./assets/icon.png",
   "license": "MIT",
   "author": "Tongfengqi contributors",
@@ -22,6 +22,8 @@
   "files": [
     "skills",
     "assets",
+    "docs",
+    "CHANGELOG.md",
     "cordis.patch.yml",
     "README.md",
     "LICENSE",
