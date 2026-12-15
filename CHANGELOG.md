@@ -2,6 +2,10 @@
 
 规则演进和早先的说明都放这里；README 只写**现在**怎么用。
 
+## 0.2.10 — 2026-12-15
+
+- 修复 8 个人物 `FIDELITY.md` 指向不存在的 `references/fidelity-scorecard.md` 的遗留断链：从女娲官方参考文件补回 `references/fidelity-scorecard.md`，并在 THIRD_PARTY_NOTICES 里说明来源。包 files 列表加入 `references`。
+
 ## 0.2.9 — 2026-12-15
 
 - 演示视频与封面已从仓库当前文件和整段历史中移除，README 与包内容说明同步删除视频链接；降低仓库体积和克隆成本。

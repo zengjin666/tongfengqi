@@ -19,6 +19,8 @@
   - `taleb-perspective`
   - `mrbeast-perspective`
 
+`references/fidelity-scorecard.md` 是女娲的人物 Skill 保真度评分卡参考文件（MIT），用于给各 `FIDELITY.md` 的方法论链接提供有效落点。
+
 上述示例的原作者署名与调研资料保存在各自目录中；如原作者或权利人认为本包的分发方式需要调整，请联系维护者处理。
 
 ## 关于人物视角

@@ -110,6 +110,13 @@
 - **档案归档验收**：新建 `E:\work_test\同风起规划\2026-12-15-实习还是考研-圆桌.md`（12,035 bytes，108 行；含三条路线、2 行分歧表、事实核查、未来一年、2027-01-31 决策门、下次复盘）。旧两份档案 hash 未变（考公 3A79D5E3DBC6、考研 559B11599DC6），**没有串档**。
 - 小缺口（记为待办，不在本轮再改）：确定性标注只在聊天小结里出现；新档案没有单独抄一份「关键结论的确定性」表（快速档不读模板，所以模板里的表没进文件）。下次可把确定性也加入快速档“必须包含”的段落。另“继续上次/复盘”跨会话读取仍待单独验证。
 
+### 0.2.10 — 2026-12-15 删除演示视频后的全项目审查
+
+- 演示视频/封面已从当前树和全部历史移除；本地 `.git` 约 899KB，`git fsck --full` 无报错，19 个提交、18 个 tag，`main` 和 v0.2.9 指向 c134bed；GitHub `contents/demo` 404，所有远端 tags 列表已更新。旧历史备份在 `E:\work_test\tools\tongfengqi-before-demo-removal.bundle`。
+- 文档审查发现 8 个 `skills/*/FIDELITY.md` 指向缺失的 `references/fidelity-scorecard.md`；从已安装的 huashu-nuwa 官方参考文件补回（MIT，THIRD_PARTY_NOTICES 已署名），package files 加 `references`。重查全部 Markdown 相对链接：0 缺失。
+- 已安装插件仍为本地链接，版本随包更新到 0.2.10；安装指令卡和 README 首屏仍在。GitHub API 的 size 字段在强制推送后暂时仍显示 165142KB（GitHub 缓存/回收延迟），以实际内容为准。
+- 已向 `0xsline/awesome-deepseek-harness` 提交 PR #943（README.md + README.zh-CN.md 各一行，Domain & Specialist Skills），状态 open / mergeable / mergeable_state unstable，无评论。等待维护者，不预判结果。
+
 ### v0.1.4（2026-12-15）——新增人物说明、品牌含义、第二轮实机演示
 
 - README 增加「同风起」名字含义（李白《上李邕》：大鹏一日同风起，扶摇直上九万里；青年志气当如大鹏直上云霄）与「怎么加一个新人物」三方法（女娲造人 / 复制 SKILL.md 文件夹 / 独立插件）。
