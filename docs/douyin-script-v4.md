@@ -1,6 +1,6 @@
 # v4 概念片 · 分镜与美术说明（48.7 秒，1080×1920，含环境配乐）
 
-成片：[demo/tongfengqi-demo-04.mp4](../demo/tongfengqi-demo-04.mp4) ｜封面：[demo/cover.png](../demo/cover.png)
+> 演示视频已从仓库移除（2026-12-15），本文只保留分镜记录。
 
 ## 美术方向
 

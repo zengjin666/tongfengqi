@@ -40,10 +40,6 @@ dsh plugin --profile desktop add github:zengjin666/tongfengqi
 
 这是一个基于 [Agent Skills](https://agentskills.io) 的免费开源技能包，内置「青年规划圆桌主持 + **11 位人物思维视角**」。人物视角是按公开著作、访谈、历史记录提炼的思维框架（其中毛主席视角附完整调研底稿、案例库、原话库与盲测记录），**不是本人，也不代表本人**。
 
-**v5.2 · AI 配音版（85.2 秒，1080×1920）：** [demo/tongfengqi-demo-05.mp4](demo/tongfengqi-demo-05.mp4) · 封面：[demo/cover.png](demo/cover.png) · [分镜与素材说明](docs/douyin-script-v5.md)
-
-> v5.2 不再让名人轮流念金句、不再整片字卡，也不再用曾劲原始录音：旁白换成年轻男声的 AI 合成声（只保留内容，不是他的原声）；中段是真实 DSH 会话录屏（先问「大三文科生考研考公还是先工作」，再补全一个普通二本汉语言文学学生的情况，追问三个人哪里不同意对方）；三位导师的三句配音是**三种普通合成声，不是模仿本人，画面标注「合成声 · 视角演绎，非本人原声」**。v5.1 的人声后期版被 v5.2 替换；旧的美术概念片 v4.1 归档在 [demo/tongfengqi-demo-04.mp4](demo/tongfengqi-demo-04.mp4)。
-
 ---
 
 ## 「同风起」是什么意思
@@ -95,14 +91,9 @@ tongfengqi/
 │   └── mrbeast-perspective/           # MrBeast：内容创作、短视频、执行
 │   （perspective-roundtable/references/plan-template.md 是规划档案模板）
 ├── docs/
-│   ├── douyin-script-v5.md            # 最新演示片（v5.2）分镜与素材
-│   ├── douyin-script-v4.md            # v4 旧概念片（存档）
 │   ├── QA.md                          # 每次改版后的自查清单与记录
+│   ├── INSTALL-CARD.md                # 给朋友的一句话安装指令
 │   └── ...
-├── demo/
-│   ├── tongfengqi-demo-05.mp4         # v5.2 AI 配音版（85.2 秒，1080×1920）
-│   ├── tongfengqi-demo-04.mp4         # v4 旧概念片
-│   └── cover.png                      # 封面图
 ├── CHANGELOG.md                       # 版本与规则演进（旧补丁说明都在这里）
 ├── install.ps1                        # Windows：复制技能到 ~/.dsh/skills
 ├── install.sh                         # macOS/Linux：复制技能到 ~/.dsh/skills

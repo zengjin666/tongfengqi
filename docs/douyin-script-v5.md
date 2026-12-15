@@ -1,6 +1,6 @@
 # v5.2 AI 配音版 · 分镜与素材说明（85.2 秒，1080×1920）
 
-成片：[demo/tongfengqi-demo-05.mp4](../demo/tongfengqi-demo-05.mp4) ｜ 封面：[demo/cover.png](../demo/cover.png)
+> 演示视频已从仓库移除（2026-12-15），本文只保留分镜记录。
 
 ## 这次改了哪几件根本的事
 
