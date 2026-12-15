@@ -4,6 +4,18 @@
 >
 > **不追风，同风起。** 给还在读书、刚毕业、刚起步的年轻人做规划。请几位不同领域的人，陪你把下一步想清楚一点——决定权在你自己。
 
+## 先安装（DSH）
+
+在终端运行（把 `desktop` 换成你正在用的 profile 名，如 `web`）：
+
+```bash
+dsh plugin --profile desktop add github:zengjin666/tongfengqi
+```
+
+或者在 DSH 里对助手说「把 github:zengjin666/tongfengqi 装成插件」。装完**新开一个会话**。插件页的「已安装插件」里能看到 `tongfengqi`。
+
+> 已经装了插件，就不要再运行下面的手动复制脚本或往 `.dsh/skills` 再复制一份——两种方式**二选一**，同时装会出现同名技能两份。
+
 ## 刚装完：30 秒上手（复制就能用）
 
 **在 DSH 新开一个会话，发下面任意一句（把情况换成你自己的）：**
@@ -148,6 +160,8 @@ dsh plugin --profile desktop add github:zengjin666/tongfengqi
 
 ### 方式二：手动复制技能（没有 dsh 命令时）
 
+> 只在不能按上面方式安装插件时才用；和插件安装**二选一**，不要同时装两份。
+
 **Windows（PowerShell）**：在本目录运行
 
 ```powershell
@@ -169,7 +183,7 @@ bash ./install.sh
 
 ### 方式三：其他支持 Agent Skills 的工具
 
-把 `skills/` 下各人物目录放进对应 runtime 的 skills 目录即可（如 Claude Code、Codex、Cursor、OpenCode 等，具体路径看其文档）。本包遵循 Agent Skills 的 `SKILL.md` 约定。
+把 `skills/` 下各人物目录放进对应 runtime 的 skills 目录即可（如 Claude Code、Codex、Cursor、OpenCode 等，具体路径看其文档）。本包遵循 Agent Skills 的 `SKILL.md` 约定；**除 DSH 外没有实测过**，行为可能受各工具的 Skill 加载和文件写入方式影响。
 
 ## 怎么用
 
